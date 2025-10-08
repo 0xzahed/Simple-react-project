@@ -1,5 +1,5 @@
 import React from "react";
-import { Link } from "react-router";
+import { Link, NavLink } from "react-router";
 
 const Header = () => {
   return (
@@ -10,8 +10,11 @@ const Header = () => {
         <a className="m-2 p-2 bg-cyan-700 rounded-lg text-white" href="/mobile">Mobile</a>
          */}
 
-         <Link className="p-2 m-3 bg-cyan-600 text-white rounded-lg font-bold" to={'/'}>Home</Link>
-         <Link className="p-2 m-3 bg-cyan-600 text-white rounded-lg font-bold" to={'mobile'}>Mobile</Link>
+         <NavLink className="p-2 m-3 bg-cyan-600 text-white rounded-lg font-bold" to={'/'}>Home</NavLink>
+         <NavLink className="p-2 m-3 bg-cyan-600 text-white rounded-lg font-bold" to={'mobile'}>Mobile</NavLink>
+         <NavLink className="p-2 m-3 bg-cyan-600 text-white rounded-lg font-bold" to={'laptop'}>Laptop</NavLink>
+         <NavLink className="p-2 m-3 bg-cyan-600 text-white rounded-lg font-bold" to={'users'}>User</NavLink>
+         <NavLink className="p-2 m-3 bg-cyan-600 text-white rounded-lg font-bold" to={'users2'}>User2</NavLink>
       </nav>
     </div>
   );
